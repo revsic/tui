@@ -1,8 +1,8 @@
-mkdir ~/.local/bin
+mkdir -p ~/.local/bin
 echo 'export PATH=$HOME/.local/bin:$PATH' >>~/.bashrc
 . ~/.bashrc
 
-apt update && apt install -y curl git golang-go fzf
+apt update && apt install -y curl git golang-go fzf python3.12-dev
 
 # install uv
 curl -LsSf https://astral.sh/uv/install.sh | sh
